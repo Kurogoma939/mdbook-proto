@@ -1,0 +1,25 @@
+[book]
+authors = ["Sample Team"]
+language = "ja"
+src = "src"
+title = "サンプル SaaS プラットフォーム 設計書"
+description = "mdbook による設計ドキュメントのサンプル"
+
+[build]
+build-dir = "dist"
+create-missing = false
+
+[preprocessor.mermaid]
+command = "mdbook-mermaid"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "ayu"
+git-repository-url = ""
+additional-css = ["theme/custom.css"]
+additional-js = ["mermaid.min.js", "mermaid-init.js"]
+
+[output.html.search]
+enable = true
+limit-results = 30
+boost-hierarchy = 2

@@ -1,0 +1,87 @@
+/* DEP Platform Design Book - Custom Styles */
+
+/* テーブルの視認性向上 */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+}
+
+table th {
+  background-color: var(--table-header-bg);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+table td, table th {
+  padding: 0.5em 0.75em;
+  border: 1px solid var(--table-border-color);
+}
+
+table tr:nth-child(even) {
+  background-color: var(--table-alternate-bg);
+}
+
+/* コードブロック内のMermaid図 */
+pre code {
+  font-size: 0.85em;
+  line-height: 1.5;
+}
+
+/* Mermaid図の表示改善 */
+pre.mermaid {
+  background: transparent;
+  border: none;
+  text-align: center;
+  padding: 1.5em 0;
+  overflow-x: auto;
+}
+
+pre.mermaid svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ER図のエンティティを見やすく */
+pre.mermaid .entityBox {
+  rx: 6;
+  ry: 6;
+}
+
+pre.mermaid .entityLabel {
+  font-size: 14px;
+}
+
+/* シーケンス図のスタイル */
+pre.mermaid .actor {
+  rx: 6;
+  ry: 6;
+}
+
+pre.mermaid .messageText {
+  font-size: 13px;
+}
+
+pre.mermaid .noteText {
+  font-size: 12px;
+}
+
+/* 見出しのスタイル調整 */
+h1 {
+  border-bottom: 2px solid var(--sidebar-active);
+  padding-bottom: 0.3em;
+}
+
+h2 {
+  border-bottom: 1px solid var(--table-border-color);
+  padding-bottom: 0.2em;
+  margin-top: 1.5em;
+}
+
+/* blockquote のスタイル（注意書き用） */
+blockquote {
+  border-left: 4px solid var(--sidebar-active);
+  padding: 0.5em 1em;
+  margin: 1em 0;
+  background-color: var(--quote-bg);
+}
